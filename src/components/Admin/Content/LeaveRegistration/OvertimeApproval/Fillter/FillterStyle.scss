@@ -1,0 +1,55 @@
+.overtime-approval-content {
+  .wrap_fillter {
+    margin-bottom: 20px;
+    
+    .fillter-overtime-approval {
+      margin-top: 15px;
+      padding: 20px;
+      background-color: #f8f9fa;
+      border-radius: 8px;
+      border: 1px solid #dee2e6;
+    }
+  }
+}
+
+.overtime-approval-status-Daduyet {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.overtime-approval-status-Chuaduyet {
+  color: #ffc107;
+  font-weight: bold;
+}
+
+.overtime-approval-status-Tuchoi {
+  color: #dc3545;
+  font-weight: bold;
+}
+.overtime-approval-list {
+  .overtime-approval-table {
+    font-size: 14px;
+    
+    th {
+      background-color: #f8f9fa;
+      font-weight: 600;
+      text-align: center;
+      vertical-align: middle;
+    }
+    
+    td {
+      vertical-align: middle;
+    }
+  }
+}
+.fillter-overtime-approval {
+  .form-label {
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  
+  .form-control,
+  .form-select {
+    font-size: 14px;
+  }
+}
